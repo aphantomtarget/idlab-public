@@ -1,0 +1,1 @@
+module.exports = (req, res) => { const e = process.env; res.json({ VERCEL_ENV: e.VERCEL_ENV, VERCEL_URL: e.VERCEL_URL, VERCEL_BRANCH_URL: e.VERCEL_BRANCH_URL, VERCEL_PROJECT_PRODUCTION_URL: e.VERCEL_PROJECT_PRODUCTION_URL }); };
